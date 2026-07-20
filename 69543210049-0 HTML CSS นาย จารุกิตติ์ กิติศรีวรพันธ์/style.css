@@ -1,0 +1,61 @@
+/* Element Selectors */
+body {
+    font-family: Serif;
+    font-weight: normal;
+    font-size: 16px;
+    color: #333;
+    text-align: center;
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 5px 5px 5px #FF0000;
+    color: #0066cc;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+    color: #333;
+}
+
+p {
+    font-size: 18px;
+    text-align: center;
+    font-weight: normal;
+}
+
+.highlight {
+    background-color: yellow;
+    padding: 5px;
+    font-weight: bold;
+    color: black;
+}
+
+#main-header {
+    background-color: blue;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    margin: 20px 0;
+    border-radius: 5px;
+}
+
+.btn {
+    background-color: lightgray;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: blue;
+    color: white;
+}
